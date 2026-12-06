@@ -1,0 +1,6 @@
+issue_id,page_or_component,wcag_reference,evidence,severity,user_impact,recommended_fix,owner,status
+AUD-01,Homepage navigation,2.1.1 Keyboard; 2.4.3 Focus Order,ADD_SCREENSHOT_AND_EXACT_OBSERVATION,To assess,Describe actual user impact after testing,Describe smallest verified remediation,Frontend,Needs verification
+AUD-02,Homepage interactive controls,2.4.7 Focus Visible,ADD_SCREENSHOT_AND_EXACT_OBSERVATION,To assess,Describe actual user impact after testing,Describe smallest verified remediation,Frontend,Needs verification
+AUD-03,Homepage search control,3.3.2 Labels or Instructions; 4.1.2 Name Role Value,ADD_ACCESSIBILITY_TREE_SCREENSHOT,To assess,Describe actual user impact after testing,Add or correct an associated accessible name if missing,Frontend,Needs verification
+AUD-04,Homepage informative images,1.1.1 Non-text Content,ADD_SCREENSHOT_AND_IMAGE_ALT_OBSERVATION,To assess,Describe actual user impact after testing,Provide meaningful alt text or empty alt for decorative images,Frontend,Needs verification
+AUD-05,Homepage heading structure,1.3.1 Info and Relationships,ADD_HEADING_OUTLINE_SCREENSHOT,To assess,Describe actual user impact after testing,Use semantic headings in a meaningful hierarchy,Frontend,Needs verification

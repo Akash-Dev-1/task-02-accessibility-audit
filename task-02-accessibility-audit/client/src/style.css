@@ -1,0 +1,18 @@
+* { box-sizing: border-box; }
+:root { font-family: system-ui, sans-serif; color: #1d2939; background: #f5f7fa; }
+body { margin: 0; line-height: 1.6; }
+.skip-link { position: absolute; left: 1rem; top: -5rem; background: #fff; padding: .75rem; z-index: 10; }
+.skip-link:focus { top: 1rem; }
+.site-header { background: #173b63; color: #fff; padding: 2rem max(1.25rem, calc((100% - 900px)/2)); }
+.site-header h1 { margin: .25rem 0; line-height: 1.2; }
+.eyebrow, .meta { opacity: .85; font-size: .9rem; }
+.container { max-width: 900px; margin: 2rem auto; padding: 0 1.25rem; }
+.section-heading { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+button { border: 2px solid #173b63; background: #fff; color: #173b63; border-radius: .4rem; padding: .65rem 1rem; font: inherit; cursor: pointer; }
+button:hover { background: #eaf1f8; }
+:focus-visible { outline: 3px solid #d18b00; outline-offset: 3px; }
+.issue-list { list-style: none; padding: 0; display: grid; gap: 1rem; }
+.issue-card { background: #fff; border: 1px solid #d0d5dd; border-radius: .6rem; padding: 1rem 1.25rem; }
+.issue-card h3 { margin: 0 0 .5rem; }
+.issue-card p { margin: .25rem 0; }
+@media (max-width: 520px) { .section-heading { align-items: flex-start; flex-direction: column; } }

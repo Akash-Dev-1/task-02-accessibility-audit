@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="A small accessibility audit issue register demo." />
+    <title>Accessibility Audit Issue Register</title>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <header class="site-header">
+      <p class="eyebrow">Task 02 · Repository architecture demo</p>
+      <h1>Accessibility audit issue register</h1>
+      <p>Sample issues from the local API. Replace sample data with verified audit findings.</p>
+    </header>
+    <main id="main" class="container">
+      <section aria-labelledby="issues-heading">
+        <div class="section-heading">
+          <h2 id="issues-heading">Tracked checks</h2>
+          <button id="refresh-button" type="button">Refresh issues</button>
+        </div>
+        <p id="status" role="status" aria-live="polite">Loading issues…</p>
+        <ul id="issue-list" class="issue-list"></ul>
+      </section>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
